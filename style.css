@@ -1,0 +1,150 @@
+@import "https://fonts.googleapis.com/css?family=Bungee+Shade";
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+}
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.sky {
+  height: 40%;
+  background-color: skyblue;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.grass {
+  height: 30%;
+  background-color: seagreen;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.road {
+  height: 30%;
+  background-color: dimgrey;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.plane {
+  animation-name: plane;
+  animation-duration: 4s;
+  position: absolute;
+  animation-iteration-count: unset;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes plane {
+  from {
+    transform: translate(0vw);
+  }
+
+  to {
+    transform: translate(100vw);
+    opacity: 0;
+  }
+}
+
+.man {
+  position: absolute;
+  animation-name: manwalking;
+  animation-duration: 15s;
+  position: absolute;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes manwalking {
+  from {
+    transform: translate(0vw);
+  }
+
+  to {
+    transform: translate(100vw);
+  }
+}
+
+.bullet {
+  animation-name: fire;
+  width: 150px;
+  height: 15px;
+  position: absolute;
+  left: 400px;
+  bottom: 227px;
+  animation-duration: 1s;
+  position: absolute;
+  animation-iteration-count: unset;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fire {
+  from {
+    transform: translate(0vw);
+  }
+
+  to {
+    transform: translate(57vw);
+    opacity: 0;
+  }
+}
+
+.car {
+  animation-name: car;
+  width: 200px;
+  position: absolute;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  left: 1700px;
+  animation-fill-mode: forwards;
+}
+
+@keyframes car {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.explosion {
+  left: 1670px;
+  position: absolute;
+  animation-name: explosion;
+  animation-fill-mode: forwards;
+  animation-duration: 1.5s;
+  animation-delay: 1s;
+  opacity: 0;
+}
+
+@keyframes explosion {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 100;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
